@@ -2,7 +2,9 @@
 
 Веб-приложение для семантической сегментации перепелиных яиц и помидоров черри (красных и оранжевых) с помощью переобученной модели YOLO.
 
-![Demo](https://via.placeholder.com/800x400.png?text=YOLO+Segmentation+Demo)
+<p align="center">
+  <img src="Demo_photos/image1.png" width="800" alt="Demo photo">
+</p>
 
 ## ✨ Возможности
 
@@ -51,7 +53,7 @@ project-root/
 **Требования**: Docker Engine 20.10+
 
 ```bash
-# 1. Сборка образа
+# 1. Сборка образа (может занять некоторое время)
 docker build -t yolo-segmentation:cpu .
 
 # 2. Запуск контейнера
