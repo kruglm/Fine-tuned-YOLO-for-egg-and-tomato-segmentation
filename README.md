@@ -32,6 +32,7 @@
 | Форматы изображений | JPG, JPEG, PNG, BMP, WEBP |
 
 ## 📁 Структура проекта
+```
 project-root/
 ├── app.py              # Streamlit-интерфейс приложения
 ├── inference.py        # Логика загрузки модели, инференса и визуализации
@@ -40,6 +41,7 @@ project-root/
 ├── requirements.txt    # Python-зависимости
 ├── Dockerfile          # Конфигурация Docker-образа
 └── README.md           # Документация проекта
+```
 
 
 ## 🚀 Установка и запуск
